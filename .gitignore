@@ -1,0 +1,10 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+work/pw-browsers/
+work/
+outputs/
+CLAUDE_HANDOFF.md
+CLAUDE_REDESIGN_PROMPT.txt
+*.tsbuildinfo
