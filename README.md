@@ -2,6 +2,19 @@
 
 A privacy-first React, TypeScript, and Vite workspace for editing PDFs, images, and browser-supported file conversions. Standard operations run locally inside your browser with no file uploads.
 
+## Project status
+
+Paperplane is a work in progress. More improvements are planned, and some advanced PDF and document-conversion features are not available yet. The public repository is shared so people can see the project as it develops; the list below describes possible future work, not features that are already implemented.
+
+### Planned improvements
+
+- Improve reliability and clearer error messages for unusual or very large files.
+- Expand PDF editing and annotation workflows, including more page-level controls.
+- Add broader document conversion support where it can run reliably in the browser.
+- Improve accessibility, keyboard navigation, and small-screen layouts across every tool.
+- Expand automated coverage for edge cases, browser compatibility, and download outputs.
+- Add clearer documentation for current limitations and supported file formats.
+
 ## Run locally
 
 ```bash
